@@ -1,8 +1,5 @@
 Welcome to the CODSOFT wiki!
 
-
-import re
-
 def chatbot_response(user_input):
     user_input = user_input.lower()
 
